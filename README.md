@@ -48,24 +48,25 @@ Uptrend_Signal evaluates to 1.0 when the 50-day moving average exceeds the 200-d
 
 # Project Structure
 
+```text
 invest_quant_for_beginner/
 ├── app/
 │   ├── __init__.py
-│   ├── main.py                  # FastAPI routes, Pydantic schemas & grounded rationale builder
+│   ├── main.py              # FastAPI routes, Pydantic schemas & grounded rationale builder
 │   ├── services/
 │   │   ├── __init__.py
-│   │   └── market_data.py       # indianapi.in client, SQLite cache & API quota guard
+│   │   └── market_data.py   # indianapi.in client, SQLite cache & API quota guard
 │   └── engine/
 │       ├── __init__.py
-│       ├── scorer.py            # Multi-factor stock scoring & risk-adjusted allocation
-│       └── backtest.py          # Historical portfolio vs. equal-weight benchmark simulation
+│       ├── scorer.py        # Multi-factor stock scoring & risk-adjusted allocation
+│       └── backtest.py      # Historical portfolio vs. equal-weight benchmark simulation
 ├── tests/
 │   ├── __init__.py
-│   └── test_engine.py           # Offline pytest suite for scoring, drawdown & API responses
-├── dashboard.py                 # Interactive Streamlit & Plotly frontend
+│   └── test_engine.py       # Offline pytest suite for scoring, drawdown & API responses
+├── dashboard.py             # Interactive Streamlit & Plotly frontend
 ├── .gitignore
 └── README.md
-
+```
 
 ### 1. Configure Environment Variable
 Create a `.env` file in the project root:
