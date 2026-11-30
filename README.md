@@ -32,6 +32,7 @@ A risk-aware Indian equity portfolio recommendation and historical backtesting e
           ┌──────────────────────────────┐
           │  indianapi.in REST API       │
           └──────────────────────────────┘
+```
 
 # Quantitative Methodology
 
@@ -65,18 +66,19 @@ invest_quant_for_beginner/
 ├── .gitignore
 └── README.md
 
-### 2. Configure Environment Variable
+
+### 1. Configure Environment Variable
 Create a `.env` file in the project root:
 ```env
 INDIAN_API_KEY=your_indianapi_key_here
 ```
 
-### 3. Run Offline Unit Tests
+### 2. Run Offline Unit Tests
 ```bash
 pytest -v
 ```
 
-### 4. Launch Backend & Dashboard
+### 3. Launch Backend & Dashboard
 Open two terminals with `venv` activated:
 ```bash
 # Terminal 1: Start FastAPI backend (Swagger UI at [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs))
